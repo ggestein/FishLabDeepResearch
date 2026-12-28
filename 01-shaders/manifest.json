@@ -1,0 +1,85 @@
+{
+  "files": {
+    "shared.wgsl": {
+      "bytes": 52285,
+      "sha256": "e052c4c820f3359a1beb7824e7e7b8554a0024c278e937584c914d045ae44a53"
+    },
+    "physics.wgsl": {
+      "bytes": 360079,
+      "sha256": "ef00bf33e1fb665276c57c2d6246d80d936e5143944a9add5161ba059e055624"
+    },
+    "fish.wgsl": {
+      "bytes": 120411,
+      "sha256": "724556a09192ed41a9d61fa757fbb807aa894d5196c28a4f7bf7c9685efdc251"
+    },
+    "ship.wgsl": {
+      "bytes": 52921,
+      "sha256": "ebdbb77a912e2efbbe811a73ded52ca1d83dd035124b6668ceb418b86665b686"
+    },
+    "whale.wgsl": {
+      "bytes": 5226,
+      "sha256": "11a785325566e9c29f88d85d4e83775c5a10a57d60cc35091a481553f8979cc3"
+    },
+    "fish_skin.wgsl": {
+      "bytes": 9958,
+      "sha256": "054e9e1587b02231ed64898d86c037f7197b94fd5979f519a971c3a236cd97f2"
+    },
+    "pattern_bake.wgsl": {
+      "bytes": 891,
+      "sha256": "ea499551559c6ed8bf109e2d596ffcb49ea75ee7144395ff4a5ee28ede4a6cea"
+    },
+    "fish_patterns.wgsl": {
+      "bytes": 12255,
+      "sha256": "aef9fea69ef0df8d79f24eccaa3148bbb106f39f4dde3b701ed31a0f6ea4c1ea"
+    },
+    "fishlab": {
+      "bytes": 39034712,
+      "sha256": "aaa769fea5a510bee4c6b1946a93df046a739244fddd5c969e90b61aeb6db793"
+    },
+    "Fishlab.exe": {
+      "bytes": 2554368,
+      "sha256": "daf83e55a94701abfd8a6726683e9c1fe0e4ea2413335f0248116b0e442173e1"
+    },
+    "asset/tech_nodes.csv": {
+      "bytes": 12840,
+      "sha256": "41af6e2372b23cc2363a04cd8a4c8a2160d334e22fdb503f5c9fb92a65eb1b81"
+    }
+  },
+  "layout": {
+    "Body": {
+      "odin": "pos:[2]f32,vel:[2]f32,pos_prev:[2]f32,school_center:[2]f32,radius:f32,inv_mass:f32,damage:f32,pop_time:f32,hit_time:f32,pattern:f32,tier:f32,school:f32,flags:u32,spawn_time:f32",
+      "size": 72,
+      "align": 8
+    },
+    "BigBody": {
+      "odin": "pos:[2]f32,vel:[2]f32,kind:f32,size:f32,angle:f32,seed:f32,dart_t:f32,damage:f32,spawn_t:f32,radius:f32,inv_mass:f32,alive:f32,hit_time:f32",
+      "size": 64,
+      "align": 8
+    },
+    "Push": {
+      "odin": "whale_data:[8][4]f32,ink_data:[4][4]f32,bot_ability_mask:[4]u32,roster_packed:[3][4]u32,roster_split:[4]u32,species_looks:f32,species_look_seed:f32,screen:[2]f32,count:u32,time:f32,delta:f32,mode:u32,lab_cols:f32,lab_rows:f32,lab_scroll_x:f32,lab_scroll_y:f32,lab_zoom:f32,scanner_on:f32,cursor_x:f32,cursor_y:f32,damage_radius:f32,scene:f32,suck:f32,shockwave_time:f32,shockwave_x:f32,shockwave_y:f32,fish_damage:f32,zoom:f32,lod_fan:f32,suck_radius:f32,suck_strength:f32,shockwave_radius:f32,shockwave_strength:f32,shockwave_duration:f32,fish_speed_mult:f32,beat_interval:f32,scan_damage_mult:f32,ring_damage_mult:f32,level:f32,milestone:f32,fish_no_regen:f32,fish_m4_legacy:f32,fish_armor:f32,bot_count:f32,bot_lightning_on:f32,bot_lasers_on:f32,bot_event_on:f32,obstacle_n:f32,bot_shock_radius:f32,bot_pull_power:f32,laser_range:f32,laser_width:f32,laser_count:f32,laser_duration:f32,laser_spin_speed:f32,laser_giant:f32,laser_fan_step:f32,turret_power:f32,crit_chance:f32,crit_mult:f32,init_seed:f32,init_max_tier:f32,init_max_pattern:f32,blackhole_on:f32,whale_on:f32,whale_time:f32,cursor_style:f32,jelly_count:f32,init_fixed_pattern:f32,init_fixed_tier:f32,init_center_x:f32,init_center_y:f32,init_id_offset:f32,sandbox_on:f32,clip_left:f32,clip_top:f32,clip_right:f32,clip_bottom:f32,overlay_pattern:f32,fish_name_seed:f32,ship_off:f32,ship_w_core:f32,ship_w_blue:f32,ship_w_small:f32,ship_pan_x:f32,ship_pan_y:f32,ship_scale:f32,bot_pulse:f32,laser_power:f32,school_density:f32,blackhole_power:f32,blackhole_radius:f32,blackhole_collect:f32,blackhole_chance:f32,vortex_glow:f32,bot_shock_chance:f32,crit_blast_radius:f32,chain_jumps:f32,tesla_bolt:f32,lure_runner:f32,grip_hold:f32,constrict_coil:f32,grip_spent_mask:u32,eel_wire:f32,manta_wake:f32,hammer_beam:f32,hammer_t:f32,hammer_spin:f32,shark_refire_mask:u32,maelstrom_burst:f32,maelstrom_t:f32,sonar_ping_t:f32,sonar_power:f32,sonar_resp_t:f32,sonar_call_bot:f32,spine_pulse_t:f32,tesla_pulse_t:f32,tesla_arc_bot:f32,tesla_charge_t:f32,tesla_live_t:f32,cursor_prev_x:f32,cursor_prev_y:f32,manta_sweep_af:f32,manta_sweep_headx:f32,manta_sweep_y:f32,manta_sweep_dir:f32,bot_shell_mask:u32,spin_time:f32,creature_catch_mask:u32,creature_easy_mask:u32,creature_hard_mask:u32,snake_tough:f32,hard_tough:f32,cursor_flee:f32,sorter_wall_x:f32,sorter_right_x:f32,sorter_top_y:f32,sorter_bot_y:f32,sorter_pipe_x0:f32,sorter_pipe_x1:f32,sorter_feed_y0:f32,sorter_feed_y1:f32,undiscovered_mask0:u32,undiscovered_mask1:u32,dbg_rings:f32,beam_lens_off:f32,creature_regen:f32,fish_min_radius:f32",
+      "size": 848,
+      "align": 16
+    }
+  },
+  "budget_constants_same_in_PE_and_ELF": {
+    "FX": [
+      1.0,
+      0.85,
+      0.7,
+      0.55
+    ],
+    "fan_max": [
+      20.0
+    ],
+    "body_cap": [
+      192000.0
+    ],
+    "budget": [
+      100000.0
+    ],
+    "late_cap": [
+      69420.0
+    ]
+  }
+}

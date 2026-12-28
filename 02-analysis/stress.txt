@@ -1,0 +1,8 @@
+GPU NVIDIA GeForce RTX 3080 Ti 621.47 Vulkan
+600  binned=65536  moving=65536  peak/cell=114  PASS
+1200  binned=65536  moving=65535  peak/cell=239  PASS
+1800  binned=65536  moving=65536  peak/cell=243  PASS
+2400  binned=65536  moving=65536  peak/cell=353  PASS
+3000  binned=65536  moving=65536  peak/cell=179  PASS
+3600  binned=65536  moving=65536  peak/cell=283  PASS
+Saved minute.png

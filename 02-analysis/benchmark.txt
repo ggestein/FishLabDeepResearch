@@ -1,0 +1,8 @@
+GPU NVIDIA GeForce RTX 3080 Ti 621.47 Vulkan
+Offscreen 1600x900 | 1 fixed step + HDR + two reductions + resolve | 24 warmup / 120 measured | 5 repeats
+N=65536 F=1 contacts=0 instances=65536  ms: 0.243 0.243 0.244 0.254 0.245  median=0.244  binned=65536  moving=65536  peak/cell=62  PASS
+N=65536 F=16 contacts=0 instances=1048576  ms: 0.977 0.902 0.898 0.902 0.916  median=0.902  binned=65536  moving=65536  peak/cell=62  PASS
+N=65536 F=16 contacts=1 instances=1048576  ms: 0.943 0.935 0.958 0.955 0.952  median=0.952  binned=65536  moving=65536  peak/cell=59  PASS
+N=1048576 F=1 contacts=0 instances=1048576  ms: 1.827 1.819 1.840 1.828 1.841  median=1.828  binned=1048576  moving=1048576  peak/cell=912  PASS
+N=1048576 F=4 contacts=0 instances=4194304  ms: 4.013 4.030 4.003 4.009 4.026  median=4.013  binned=1048576  moving=1048576  peak/cell=912  PASS
+N=69420 F=20 contacts=0 instances=1388400  ms: 1.152 1.156 1.150 1.586 1.154  median=1.154  binned=69420  moving=69420  peak/cell=65  PASS
